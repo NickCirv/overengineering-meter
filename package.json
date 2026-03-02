@@ -1,0 +1,28 @@
+{
+  "name": "overengineering-meter",
+  "version": "1.0.0",
+  "description": "Detect abstraction hell in your codebase. Galaxy Brain score. Are you building a space shuttle to go to the shop?",
+  "type": "module",
+  "bin": {
+    "overengineering-meter": "./index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "code-quality",
+    "static-analysis",
+    "developer-tools",
+    "yagni",
+    "complexity",
+    "overengineering",
+    "abstraction",
+    "code-review"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NickCirv/overengineering-meter"
+  },
+  "homepage": "https://github.com/NickCirv/overengineering-meter#readme"
+}
